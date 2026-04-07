@@ -1,0 +1,16 @@
+venv/
+triposr-backend/venv/
+node_modules/
+
+backend/checkpoints/
+TripoSR/checkpoints/
+
+*.pt
+*.pth
+*.ckpt
+
+output/
+temp/
+
+__pycache__/
+*.pyc
